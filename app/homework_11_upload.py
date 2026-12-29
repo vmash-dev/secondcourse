@@ -33,4 +33,3 @@ s3.upload_file(
 )
 
 print(f"Завантажено в {bucket}/{file_name}")
-
